@@ -1,0 +1,17 @@
+{
+  "name": "Ujjwal Shrestha — Cargo Sales & Operations",
+  "short_name": "Ujjwal Shrestha",
+  "description": "Portfolio of Ujjwal Shrestha — cargo sales and operations professional based in Kathmandu, Nepal.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1624",
+  "theme_color": "#0b1624",
+  "icons": [
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
