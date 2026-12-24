@@ -5,8 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Page not found — Ujjwal Shrestha</title>
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,12 +15,6 @@
       --bg: #ffffff; --text: #111111; --soft: #3f3f46; --muted: #71717a;
       --border: #e4e4e7; --line: #d4d4d8; --inverse-bg: #111111; --inverse-text: #ffffff;
       --sans: 'Manrope', system-ui, sans-serif; --mono: 'DM Mono', monospace;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0b0b0c; --text: #f4f4f5; --soft: #d4d4d8; --muted: #a1a1aa;
-        --border: #27272a; --line: #3f3f46; --inverse-bg: #f4f4f5; --inverse-text: #0b0b0c;
-      }
     }
     * { box-sizing: border-box; }
     body {
@@ -46,10 +39,10 @@
       text-decoration: none; font: 600 13.5px var(--sans); border: 1px solid transparent;
       transition: opacity .2s, background-color .2s, border-color .2s;
     }
-    .primary { background: var(--inverse-bg); color: var(--inverse-text); border-color: var(--inverse-bg); }
-    .primary:hover { opacity: .84; }
-    .ghost { border-color: var(--line); color: var(--text); background: transparent; }
-    .ghost:hover { border-color: var(--text); }
+    a.btn.primary { background: var(--inverse-bg); color: var(--inverse-text); border-color: var(--inverse-bg); }
+    a.btn.primary:hover { opacity: .84; }
+    a.btn.ghost { border-color: var(--line); color: var(--text); background: transparent; }
+    a.btn.ghost:hover { border-color: var(--text); }
     footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--border); font: 400 9.5px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
   </style>
 </head>

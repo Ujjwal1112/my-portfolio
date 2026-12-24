@@ -35,9 +35,8 @@
       var root = document.documentElement;
       root.classList.add('js');
       try {
-        var saved = localStorage.getItem('us-theme');
+        var saved = localStorage.getItem('us-theme-v2');
         if (saved === 'dark' || saved === 'light') root.dataset.theme = saved;
-        else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) root.dataset.theme = 'dark';
       } catch (e) {}
     })();
   </script>

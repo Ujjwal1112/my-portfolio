@@ -50,7 +50,7 @@
   function toggleTheme() {
     const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
     applyTheme(next);
-    store.set('us-theme', next);
+    store.set('us-theme-v2', next);
     toast(next === 'dark' ? 'Dark theme on' : 'Light theme on');
   }
   applyTheme(root.dataset.theme === 'dark' ? 'dark' : 'light');
