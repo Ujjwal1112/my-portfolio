@@ -41,6 +41,8 @@
   const themeBtn = $('#themeToggle');
   function applyTheme(theme) {
     root.dataset.theme = theme;
+    const metaTheme = document.getElementById('metaTheme');
+    if (metaTheme) metaTheme.setAttribute('content', theme === 'dark' ? '#0b0b0c' : '#ffffff');
     if (themeBtn) {
       themeBtn.setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
     }
